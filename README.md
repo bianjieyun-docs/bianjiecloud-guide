@@ -2,7 +2,7 @@
 
 > 官网：[边界云加速](https://bianjiecloud.com/) · 本仓库整理 边界云加速 的使用教程、相关工具和常见问题，持续更新。
 
-关键词：sing-box · invert · sing-box action · sing-box 路由规则 · sing-box check · sing-box 配置检查 · default_domain_resolver · curl · --connect-timeout · curl --noproxy · NO_PROXY · sing-box route.final · 默认出站 · auto_detect_interface · store_dns · DNS rule_set · route.rule_set · rule_set · tracert · 路由诊断 · PowerShell curl · curl.exe · HTTP 代理诊断 · Clash Verge Rev · 7890端口被占用 · 端口冲突排查 · netstat · lsof · 流量加油包 · 套餐续费
+关键词：sing-box network · route.rules[*].network · sing-box · invert · sing-box action · sing-box 路由规则 · sing-box check · sing-box 配置检查 · default_domain_resolver · curl · --connect-timeout · curl --noproxy · NO_PROXY · sing-box route.final · 默认出站 · auto_detect_interface · store_dns · DNS rule_set · route.rule_set · rule_set · tracert · 路由诊断 · PowerShell curl · curl.exe · HTTP 代理诊断 · Clash Verge Rev · 7890端口被占用 · 端口冲突排查 · netstat · lsof
 
 ## 平台介绍
 
@@ -12,6 +12,7 @@
 
 ## 教程
 
+- [sing-box route.rules[*].network 怎么配置？按 TCP、UDP 与 ICMP 分流排查](docs/tutorials/sing-box-route-rules-network.md)
 - [sing-box invert 怎么配置？反向匹配规则与排查教程](docs/tutorials/sing-box-invert-rule-match.md)
 - [sing-box route.rules[*].action 怎么配置？route、hijack-dns 与 reject 示例](docs/tutorials/sing-box-route-rules-action-config.md)
 - [sing-box check 配置检查与返回码判断教程](docs/tutorials/sing-box-check-config-exit-code.md)
