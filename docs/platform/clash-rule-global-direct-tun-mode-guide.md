@@ -1,4 +1,4 @@
-> 本文整理自 [边界云加速 官网《智能分流和全局代理有什么区别：规则、全局、直连与 TUN 模式 · 边界云加速》](https://www.bianjiecloud.com/help/traffic-mode)，更新于 2026-10-24。
+> 本文整理自 [边界云加速 官网《智能分流和全局代理有什么区别：规则、全局、直连与 TUN 模式 · 边界云加速》](https://www.bianjiehub.com/help/traffic-mode)，更新于 2026-10-24。
 
 # 智能分流、全局与直连怎么选：Clash 模式和 TUN 接管范围说明
 
@@ -157,7 +157,7 @@ env | grep -Ei '^(http|https|all|no)_proxy='
 
 ## 参考资料
 
-- [边界云加速：智能分流和全局代理有什么区别](https://www.bianjiecloud.com/help/traffic-mode)
+- [边界云加速：智能分流和全局代理有什么区别](https://www.bianjiehub.com/help/traffic-mode)
 - [Clash Verge Rev 官方 GitHub 仓库](https://github.com/clash-verge-rev/clash-verge-rev)
 - [Clash Verge Rev 官方文档：自定义规则配置](https://github.com/clash-verge-rev/clash-verge-rev.github.io/blob/main/docs/guide/rules.md)
 - [mihomo 官方文档：TUN 配置](https://github.com/MetaCubeX/Meta-Docs/blob/main/docs/config/inbound/tun.md)
@@ -168,4 +168,4 @@ env | grep -Ei '^(http|https|all|no)_proxy='
 
 边界云加速提供跨境网络连接服务及相关客户端、订阅和使用说明。本文仅用于解释代理模式和客户端接管范围，具体配置应以客户端版本、系统环境和官方说明为准。
 
-官网：[https://bianjiecloud.com/](https://bianjiecloud.com/)
+官网：[https://www.bianjiehub.com/](https://www.bianjiehub.com/)
