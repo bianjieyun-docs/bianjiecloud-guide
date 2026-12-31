@@ -1,6 +1,6 @@
 # 2026 年 10 月 ChatGPT、Claude、Gemini 打不开怎么办：AI 工具访问排查
 
-> 本文整理自 [边界云加速 官网原文](https://www.bianjiecloud.com/help/ai-tools-access)，原文更新于 2026-10-15。
+> 本文整理自 [边界云加速 官网原文](https://www.bianjiehub.com/help/ai-tools-access)，原文更新于 2026-10-15。
 
 ## 结论先看
 
@@ -56,4 +56,4 @@ ChatGPT、Claude、Gemini 目前都不对香港开放，换日本、新加坡或
 
 边界云加速提供线路连接和访问排查相关说明，帮助用户处理 AI 工具访问中的常见问题。
 
-官网：https://bianjiecloud.com/
+官网：https://www.bianjiehub.com/
