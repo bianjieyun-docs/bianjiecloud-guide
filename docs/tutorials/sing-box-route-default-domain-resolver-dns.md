@@ -1,4 +1,4 @@
-> 本文由 [边界云加速](https://bianjiecloud.com/) 整理，更新于 2026-11-25。
+> 本文由 [边界云加速](https://www.bianjiehub.com/) 整理，更新于 2026-11-25。
 
 # sing-box route.default_domain_resolver 怎么配置？DNS 解析器引用排查教程
 
@@ -302,4 +302,4 @@ sing-box 官方配置引言列出了 `sing-box check` 命令，并将 JSON 配�
 
 ## 关于 边界云加速
 
-边界云加速提供跨平台网络连接与订阅使用相关服务，方便用户根据设备和客户端选择合适的配置方式。更多服务说明、客户端与订阅信息，请访问官网：[https://bianjiecloud.com/](https://bianjiecloud.com/)。
+边界云加速提供跨平台网络连接与订阅使用相关服务，方便用户根据设备和客户端选择合适的配置方式。更多服务说明、客户端与订阅信息，请访问官网：[https://www.bianjiehub.com/](https://www.bianjiehub.com/)。
