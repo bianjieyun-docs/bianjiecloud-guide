@@ -1,4 +1,4 @@
-> 本文由 [边界云加速](https://bianjiecloud.com/) 整理，更新于 2026-10-30。
+> 本文由 [边界云加速](https://www.bianjiehub.com/) 整理，更新于 2026-10-30。
 
 # Windows PowerShell curl 参数报错怎么办？curl.exe 代理诊断与命令排查
 
@@ -264,4 +264,4 @@ curl.exe -I -v --proxy http://127.0.0.1:7890/ --noproxy "" https://www.cloudflar
 
 ## 关于 边界云加速
 
-边界云加速提供多平台客户端配置导入、代理使用和应用层连接排查相关指引，帮助用户更清晰地定位本地配置与请求错误。更多教程与服务信息请访问官网：https://bianjiecloud.com/%E3%80%82
+边界云加速提供多平台客户端配置导入、代理使用和应用层连接排查相关指引，帮助用户更清晰地定位本地配置与请求错误。更多教程与服务信息请访问官网：https://www.bianjiehub.com/%E3%80%82
