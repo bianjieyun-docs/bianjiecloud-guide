@@ -1,4 +1,4 @@
-> 本文由 [边界云加速](https://bianjiecloud.com/) 整理，更新于 2026-10-25。
+> 本文由 [边界云加速](https://www.bianjiehub.com/) 整理，更新于 2026-10-25。
 
 # curl 应用层代理诊断：Windows PowerShell 与 macOS 如何确认 Clash 是否生效
 
@@ -270,4 +270,4 @@ curl.exe --proxy "http://127.0.0.1:7897" --verbose --output NUL --stderr .\curl-
 
 ## 关于 边界云加速
 
-[边界云加速](https://bianjiecloud.com/) 提供跨境网络访问相关的订阅与使用指引，支持结合常见客户端进行配置和排查。使用相关服务时，请遵守当地法律法规，并妥善保护订阅链接、账号凭据和配置文件。
+[边界云加速](https://www.bianjiehub.com/) 提供跨境网络访问相关的订阅与使用指引，支持结合常见客户端进行配置和排查。使用相关服务时，请遵守当地法律法规，并妥善保护订阅链接、账号凭据和配置文件。
