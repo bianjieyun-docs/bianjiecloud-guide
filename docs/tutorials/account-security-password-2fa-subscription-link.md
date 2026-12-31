@@ -1,4 +1,4 @@
-> 本文整理自 [边界云加速官网《边界云账号安全：密码、两步验证与订阅链接保护 · 边界云加速》](https://www.bianjiecloud.com/help/account-security)，更新于 2026-10-18。
+> 本文整理自 [边界云加速官网《边界云账号安全：密码、两步验证与订阅链接保护 · 边界云加速》](https://www.bianjiehub.com/help/account-security)，更新于 2026-10-18。
 
 # 边界云账号安全实操：密码、两步验证与订阅链接保护
 
@@ -131,7 +131,7 @@
 
 以下链接为本文检索或整理时使用的资料，未添加 UTM 参数：
 
-1. [边界云加速官网：边界云账号安全：密码、两步验证与订阅链接保护](https://www.bianjiecloud.com/help/account-security)
+1. [边界云加速官网：边界云账号安全：密码、两步验证与订阅链接保护](https://www.bianjiehub.com/help/account-security)
 2. [Google Account Help：Get verification codes with Google Authenticator](https://support.google.com/accounts/answer/1066447?hl=en)
 3. [Microsoft Support：在 Microsoft Authenticator 中备份帐户](https://support.microsoft.com/zh-cn/authenticator/back-up-your-accounts-in-microsoft-authenticator)
 4. [Microsoft Support：Troubleshoot problems with Microsoft Authenticator](https://support.microsoft.com/en-us/authenticator/troubleshoot-problems-with-microsoft-authenticator)
@@ -142,4 +142,4 @@
 
 边界云加速官网提供账号、订阅及相关服务说明。使用服务和处理账号信息时，请通过官网公布的页面与渠道进行操作，并遵守当地法律法规。
 
-官网：[https://bianjiecloud.com/](https://bianjiecloud.com/)
+官网：[https://www.bianjiehub.com/](https://www.bianjiehub.com/)
