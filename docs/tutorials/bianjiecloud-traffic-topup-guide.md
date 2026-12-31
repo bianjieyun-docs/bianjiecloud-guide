@@ -1,4 +1,4 @@
-> 本文整理自 [边界云加速 官网《边界云怎么加流量？流量加油包购买教程（附图） · 边界云加速》](https://www.bianjiecloud.com/help/traffic-topup)，更新于 2026-10-24。
+> 本文整理自 [边界云加速 官网《边界云怎么加流量？流量加油包购买教程（附图） · 边界云加速》](https://www.bianjiehub.com/help/traffic-topup)，更新于 2026-10-24。
 
 # 边界云流量加油包购买与到账教程：季付、年付和按量订阅怎么加流量
 
@@ -35,7 +35,7 @@
 
 ### 第 1 步：登录官网并打开订阅详情
 
-1. 使用手机或电脑浏览器打开[边界云官网](https://bianjiecloud.com/)，登录购买订阅时使用的账号。
+1. 使用手机或电脑浏览器打开[边界云官网](https://www.bianjiehub.com/)，登录购买订阅时使用的账号。
 2. 进入顶部导航中的“用户中心”。
 3. 打开“我的订阅”。
 4. 找到需要增加流量的订阅，点击“查看详情”。
@@ -124,10 +124,10 @@
 
 ## 参考资料
 
-- https://www.bianjiecloud.com/help/traffic-topup
-- https://www.bianjiecloud.com/help/plans-guide
+- https://www.bianjiehub.com/help/traffic-topup
+- https://www.bianjiehub.com/help/plans-guide
 - https://github.com/clash-verge-rev/clash-verge-rev
 
 ## 关于 边界云加速
 
-边界云加速提供订阅管理、客户端使用和流量服务相关说明，本文内容用于帮助用户理解流量加油包的购买、到账与同步流程。更多订阅信息和服务说明，请访问[边界云加速官网](https://bianjiecloud.com/)。
+边界云加速提供订阅管理、客户端使用和流量服务相关说明，本文内容用于帮助用户理解流量加油包的购买、到账与同步流程。更多订阅信息和服务说明，请访问[边界云加速官网](https://www.bianjiehub.com/)。
