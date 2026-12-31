@@ -1,4 +1,4 @@
-> 本文整理自 [边界云加速 官网《边界云怎么续费？流量不够用怎么加流量 · 边界云加速》](https://www.bianjiecloud.com/help/renew-upgrade)。
+> 本文整理自 [边界云加速 官网《边界云怎么续费？流量不够用怎么加流量 · 边界云加速》](https://www.bianjiehub.com/help/renew-upgrade)。
 
 # 套餐到期、流量不足如何处理：加油包与订阅切换指南
 
@@ -173,11 +173,11 @@ Shadowrocket 适用于 iPhone 和 iPad，不是 Windows 客户端。购买新套
 
 ## 参考资料
 
-- [边界云加速官网：边界云怎么续费？流量不够用怎么加流量](https://www.bianjiecloud.com/help/renew-upgrade)
-- [边界云加速官网：边界云怎么加流量？流量加油包购买教程](https://www.bianjiecloud.com/help/traffic-topup)
+- [边界云加速官网：边界云怎么续费？流量不够用怎么加流量](https://www.bianjiehub.com/help/renew-upgrade)
+- [边界云加速官网：边界云怎么加流量？流量加油包购买教程](https://www.bianjiehub.com/help/traffic-topup)
 - [Clash Verge Rev 官方 GitHub 组织页](https://github.com/clash-verge-rev)
 - [Clash Verge Rev 官方发布页](https://github.com/Clash-Verge-rev/clash-verge-rev/releases)
 
 ## 关于 边界云加速
 
-边界云加速提供订阅管理、客户端连接和流量使用相关服务，本文主要整理套餐加流量、重新购买和客户端切换流程。更多服务说明请访问官网：<https://bianjiecloud.com/%3E%E3%80%82
+边界云加速提供订阅管理、客户端连接和流量使用相关服务，本文主要整理套餐加流量、重新购买和客户端切换流程。更多服务说明请访问官网：<https://www.bianjiehub.com/%3E%E3%80%82
