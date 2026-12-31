@@ -1,6 +1,6 @@
 # 2026 年 10 月边界云套餐怎么选：季付、年付与按量流量包对比
 
-> 本文整理自 [边界云加速 官网原文](https://www.bianjiecloud.com/help/plans-guide)，原文更新于 2026-10-17。
+> 本文整理自 [边界云加速 官网原文](https://www.bianjiehub.com/help/plans-guide)，原文更新于 2026-10-17。
 
 ## 结论先看
 
@@ -72,4 +72,4 @@
 
 边界云加速提供季付、年付套餐与按量流量包，用户可以根据使用频率、流量需求和有效期选择合适的方案。
 
-官网：https://bianjiecloud.com/
+官网：https://www.bianjiehub.com/
