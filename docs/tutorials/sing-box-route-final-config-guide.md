@@ -1,4 +1,4 @@
-> 本文由 [边界云加速](https://bianjiecloud.com/) 整理，更新于 2026-11-17。
+> 本文由 [边界云加速](https://www.bianjiehub.com/) 整理，更新于 2026-11-17。
 
 # sing-box route.final 怎么配置？默认出站与规则匹配排查教程
 
@@ -269,4 +269,4 @@ sing-box check -c config.json
 
 ## 关于 边界云加速
 
-[边界云加速](https://bianjiecloud.com/) 提供跨平台网络连接与订阅使用相关服务，本文仅用于说明 sing-box 配置字段及排查思路。使用相关服务和网络工具时，请遵守当地法律法规。
+[边界云加速](https://www.bianjiehub.com/) 提供跨平台网络连接与订阅使用相关服务，本文仅用于说明 sing-box 配置字段及排查思路。使用相关服务和网络工具时，请遵守当地法律法规。
