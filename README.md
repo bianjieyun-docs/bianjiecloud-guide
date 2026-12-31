@@ -2,7 +2,7 @@
 
 > 官网：[边界云加速](https://www.bianjiehub.com/) · 本仓库整理 边界云加速 的使用教程、相关工具和常见问题，持续更新。
 
-关键词：sing-box ip_version · IPv4 IPv6 分流 · sing-box check · sing-box 配置检查 · sing-box ip_is_private · 私有 IP 直连 · sing-box rewrite_ttl · DNS Rule Action · sing-box network · route.rules[*].network · sing-box · invert · sing-box action · sing-box 路由规则 · default_domain_resolver · curl · --connect-timeout · curl --noproxy · NO_PROXY · sing-box route.final · 默认出站 · auto_detect_interface · store_dns · DNS rule_set · route.rule_set · rule_set · tracert · 路由诊断 · PowerShell curl · curl.exe
+关键词：sing-box package_name · Android 按应用分流 · sing-box ip_version · IPv4 IPv6 分流 · sing-box check · sing-box 配置检查 · sing-box ip_is_private · 私有 IP 直连 · sing-box rewrite_ttl · DNS Rule Action · sing-box network · route.rules[*].network · sing-box · invert · sing-box action · sing-box 路由规则 · default_domain_resolver · curl · --connect-timeout · curl --noproxy · NO_PROXY · sing-box route.final · 默认出站 · auto_detect_interface · store_dns · DNS rule_set · route.rule_set · rule_set · tracert · 路由诊断
 
 ## 平台介绍
 
@@ -12,6 +12,7 @@
 
 ## 教程
 
+- [sing-box package_name 怎么配置？Android 按应用分流教程](docs/tutorials/sing-box-package-name-android-routing.md)
 - [sing-box ip_version 怎么配置？按 IPv4 / IPv6 分流排查教程](docs/tutorials/sing-box-ip-version-route-rule.md)
 - [sing-box check 配置检查怎么判断成功？用返回码排查配置错误](docs/tutorials/sing-box-check-exit-code-config-validation.md)
 - [sing-box ip_is_private 怎么配置？私有 IP 直连规则与排查](docs/tutorials/sing-box-ip-is-private-private-ip-routing.md)
