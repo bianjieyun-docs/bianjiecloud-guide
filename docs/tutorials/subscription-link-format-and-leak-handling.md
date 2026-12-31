@@ -1,6 +1,6 @@
 # 订阅链接怎么选与泄露处理：clash_meta、v2rayn、singbox 教程（2026 年 10 月）
 
-> 本文整理自 [边界云加速 官网原文](https://www.bianjiecloud.com/help/subscription-link)，原文更新于 2026-10-15。
+> 本文整理自 [边界云加速 官网原文](https://www.bianjiehub.com/help/subscription-link)，原文更新于 2026-10-15。
 
 ## 结论先看
 
@@ -71,4 +71,4 @@
 
 ## 关于 边界云加速
 
-边界云加速提供官方客户端与订阅链接相关的使用指引。更多信息请访问官网：https://bianjiecloud.com/
+边界云加速提供官方客户端与订阅链接相关的使用指引。更多信息请访问官网：https://www.bianjiehub.com/
