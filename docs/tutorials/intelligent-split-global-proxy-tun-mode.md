@@ -1,4 +1,4 @@
-> 本文整理自 [边界云加速 官网原文](https://www.bianjiecloud.com/help/traffic-mode)，原文更新于 2026-10-15。
+> 本文整理自 [边界云加速 官网原文](https://www.bianjiehub.com/help/traffic-mode)，原文更新于 2026-10-15。
 
 # 一文看懂智能分流和全局代理：规则、全局、直连与 TUN 模式
 
@@ -67,4 +67,4 @@
 
 ## 关于 边界云加速
 
-边界云加速提供客户端流量模式和网络接管方式设置，帮助用户按需处理国内外网络请求。更多使用信息请访问官网：[https://bianjiecloud.com/](https://bianjiecloud.com/)。
+边界云加速提供客户端流量模式和网络接管方式设置，帮助用户按需处理国内外网络请求。更多使用信息请访问官网：[https://www.bianjiehub.com/](https://www.bianjiehub.com/)。
