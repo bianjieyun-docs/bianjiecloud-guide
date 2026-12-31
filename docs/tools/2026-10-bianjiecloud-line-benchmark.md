@@ -1,6 +1,6 @@
 # 2026 年 10 月边界云线路测速报告：53 条线路晚高峰延迟、速度与解锁实测
 
-> 本文整理自 [边界云加速 官网原文](https://www.bianjiecloud.com/help/line-benchmark)，原文更新于 2026-10-16。
+> 本文整理自 [边界云加速 官网原文](https://www.bianjiehub.com/help/line-benchmark)，原文更新于 2026-10-16。
 
 ## 结论先看
 
@@ -231,4 +231,4 @@ TLS 握手耗时：香港方向中位数 68 ms，新加坡方向 172 ms。这个
 
 边界云加速官网提供线路使用说明、测速记录和常见问题等内容。线路实际表现会受到时间、负载和本地网络环境影响，请结合自己的测试结果判断。
 
-官网：https://bianjiecloud.com/
+官网：https://www.bianjiehub.com/
