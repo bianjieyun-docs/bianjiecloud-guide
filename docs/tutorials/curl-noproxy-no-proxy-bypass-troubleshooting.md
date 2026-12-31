@@ -1,4 +1,4 @@
-> 本文由 [边界云加速](https://bianjiecloud.com/) 整理，更新于 2026-11-21。
+> 本文由 [边界云加速](https://www.bianjiehub.com/) 整理，更新于 2026-11-21。
 
 # curl --noproxy 怎么用？排查 NO_PROXY 导致的代理绕过
 
@@ -138,4 +138,4 @@ curl -q --verbose --max-time 20 --proxy "$PROXY_URL" --noproxy "example.com,exam
 
 ## 关于 边界云加速
 
-边界云加速文档仓库整理客户端使用、订阅导入与常见连接问题的操作说明，帮助读者按步骤排查配置。服务信息与使用入口请访问[边界云加速官网](https://bianjiecloud.com/)。
+边界云加速文档仓库整理客户端使用、订阅导入与常见连接问题的操作说明，帮助读者按步骤排查配置。服务信息与使用入口请访问[边界云加速官网](https://www.bianjiehub.com/)。
