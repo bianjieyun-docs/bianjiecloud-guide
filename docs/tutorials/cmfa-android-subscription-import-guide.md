@@ -1,4 +1,4 @@
-> 本文整理自 [边界云加速 官网《Clash Meta for Android 怎么导入订阅：安卓 CMFA 使用教程 · 边界云加速》](https://www.bianjiecloud.com/help/clash-meta-for-android)，更新于 2026-10-23。
+> 本文整理自 [边界云加速 官网《Clash Meta for Android 怎么导入订阅：安卓 CMFA 使用教程 · 边界云加速》](https://www.bianjiehub.com/help/clash-meta-for-android)，更新于 2026-10-23。
 
 # CMFA 安卓订阅导入与自动更新教程
 
@@ -145,11 +145,11 @@ Android 的省电策略可能限制应用在后台运行。可以进入系统设
 
 ## 参考资料
 
-1. [边界云官网：Clash Meta for Android 怎么导入订阅](https://www.bianjiecloud.com/help/clash-meta-for-android)
+1. [边界云官网：Clash Meta for Android 怎么导入订阅](https://www.bianjiehub.com/help/clash-meta-for-android)
 2. [MetaCubeX/ClashMetaForAndroid 官方 GitHub 仓库](https://github.com/MetaCubeX/ClashMetaForAndroid)
 3. [ClashMetaForAndroid 官方 Releases](https://github.com/MetaCubeX/ClashMetaForAndroid/releases)
 4. [Google Pixel 帮助：保持自适应电池和电池优化开启](https://support.google.com/pixelphone/answer/7015477)
 
 ## 关于 边界云加速
 
-[边界云加速](https://bianjiecloud.com/) 提供订阅管理、客户端接入和跨平台使用说明，支持用户按照设备与客户端类型选择合适的配置方式。实际可用功能、账户状态和订阅信息请以官网用户中心页面显示为准。
+[边界云加速](https://www.bianjiehub.com/) 提供订阅管理、客户端接入和跨平台使用说明，支持用户按照设备与客户端类型选择合适的配置方式。实际可用功能、账户状态和订阅信息请以官网用户中心页面显示为准。
