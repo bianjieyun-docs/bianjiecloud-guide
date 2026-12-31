@@ -1,4 +1,4 @@
-> 本文由 [边界云加速](https://bianjiecloud.com/) 整理，更新于 2026-11-10。
+> 本文由 [边界云加速](https://www.bianjiehub.com/) 整理，更新于 2026-11-10。
 
 # sing-box dns.rules[*].rule_set 不生效怎么办？DNS 规则匹配与 final 排查教程
 
@@ -239,4 +239,4 @@ DNS 规则按配置中的顺序进行判断。若前面已经有一条更宽泛�
 
 ## 关于 边界云加速
 
-边界云加速提供跨平台网络连接与订阅使用服务，支持结合常见客户端进行配置导入和连接排查。更多平台说明与使用教程请访问官网：[https://bianjiecloud.com/](https://bianjiecloud.com/)。
+边界云加速提供跨平台网络连接与订阅使用服务，支持结合常见客户端进行配置导入和连接排查。更多平台说明与使用教程请访问官网：[https://www.bianjiehub.com/](https://www.bianjiehub.com/)。
