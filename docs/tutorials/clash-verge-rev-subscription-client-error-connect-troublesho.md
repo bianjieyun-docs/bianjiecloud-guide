@@ -1,4 +1,4 @@
-> 本文由 [边界云加速器](https://bianjiecloud.com/) 整理，更新于 2026-10-14。
+> 本文由 [边界云加速器](https://www.bianjiehub.com/) 整理，更新于 2026-10-14。
 
 # Clash Verge Rev 订阅导入失败（client error Connect）排查教程
 
@@ -132,4 +132,4 @@ Windows 需要额外关注系统代理权限、服务模式、杀毒软件拦截
 
 ## 关于 边界云加速器
 
-边界云加速器提供跨平台网络加速与订阅使用相关服务，用户可根据自己的设备和客户端选择相应配置方式。更多服务说明、账户操作和订阅信息，请访问官网：[https://bianjiecloud.com/](https://bianjiecloud.com/)。
+边界云加速器提供跨平台网络加速与订阅使用相关服务，用户可根据自己的设备和客户端选择相应配置方式。更多服务说明、账户操作和订阅信息，请访问官网：[https://www.bianjiehub.com/](https://www.bianjiehub.com/)。
