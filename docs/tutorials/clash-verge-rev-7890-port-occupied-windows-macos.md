@@ -1,4 +1,4 @@
-> 本文由 [边界云加速](https://bianjiecloud.com/) 整理，更新于 2026-10-27。
+> 本文由 [边界云加速](https://www.bianjiehub.com/) 整理，更新于 2026-10-27。
 
 # Clash Verge Rev 7890 端口被占用怎么办？Windows/macOS 排查教程
 
@@ -265,4 +265,4 @@ lsof -nP -i :7890
 
 边界云加速提供跨平台代理使用相关的订阅与客户端配置指引，帮助用户完成常见客户端导入和连接排查。使用相关服务时，请遵守当地法律法规。
 
-官网：[https://bianjiecloud.com/](https://bianjiecloud.com/)
+官网：[https://www.bianjiehub.com/](https://www.bianjiehub.com/)
