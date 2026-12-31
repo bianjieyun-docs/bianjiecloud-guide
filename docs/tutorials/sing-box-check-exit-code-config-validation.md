@@ -1,4 +1,4 @@
-> 本文由 [边界云加速](https://bianjiecloud.com/) 整理，更新于 2026-12-24。
+> 本文由 [边界云加速](https://www.bianjiehub.com/) 整理，更新于 2026-12-24。
 
 # sing-box check 配置检查怎么判断成功？用返回码排查配置错误
 
@@ -160,4 +160,4 @@ printf 'sing-box check exit status: %s\n' "$status"
 
 ## 关于 边界云加速
 
-该平台整理跨平台客户端、订阅导入与网络故障排查教程，帮助用户按步骤核对配置和运行环境。更多使用说明请访问官网：https://bianjiecloud.com/
+该平台整理跨平台客户端、订阅导入与网络故障排查教程，帮助用户按步骤核对配置和运行环境。更多使用说明请访问官网：https://www.bianjiehub.com/
