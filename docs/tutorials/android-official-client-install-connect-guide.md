@@ -1,4 +1,4 @@
-> 本文整理自 [边界云加速 官网《安卓手机怎么用边界云：Android 官方客户端安装与连接 · 边界云加速》](https://www.bianjiecloud.com/help/official-client-android)，更新于 2026-10-20。
+> 本文整理自 [边界云加速 官网《安卓手机怎么用边界云：Android 官方客户端安装与连接 · 边界云加速》](https://www.bianjiehub.com/help/official-client-android)，更新于 2026-10-20。
 
 # Android 官方客户端安装与连接：边界云安卓 App 使用教程
 
@@ -237,7 +237,7 @@ Shadowrocket 是面向 iOS/iPadOS 的客户端，不属于 Android 客户端选�
 
 ## 参考资料
 
-- https://www.bianjiecloud.com/help/official-client-android
+- https://www.bianjiehub.com/help/official-client-android
 - https://developer.android.com/tools/adb
 - https://developer.android.com/develop/connectivity/vpn
 - https://developer.android.com/reference/android/net/VpnService
@@ -251,4 +251,4 @@ Shadowrocket 是面向 iOS/iPadOS 的客户端，不属于 Android 客户端选�
 
 ## 关于 边界云加速
 
-边界云加速官网提供客户端使用说明、账号与订阅管理帮助，以及常见连接问题的排查指引。安卓用户可以从官网获取官方客户端入口和相关支持信息：<https://bianjiecloud.com/%3E
+边界云加速官网提供客户端使用说明、账号与订阅管理帮助，以及常见连接问题的排查指引。安卓用户可以从官网获取官方客户端入口和相关支持信息：<https://www.bianjiehub.com/%3E
