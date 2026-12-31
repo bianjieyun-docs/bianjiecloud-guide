@@ -1,4 +1,4 @@
-> 本文整理自 [边界云加速官网《边界云支持哪些付款方式：支付宝、微信、USDT 付款问题 · 边界云加速》](https://www.bianjiecloud.com/help/payment-methods)，更新于 2026-10-22。
+> 本文整理自 [边界云加速官网《边界云支持哪些付款方式：支付宝、微信、USDT 付款问题 · 边界云加速》](https://www.bianjiehub.com/help/payment-methods)，更新于 2026-10-22。
 
 # 边界云付款方式与 USDT TRC20 支付排查指南
 
@@ -123,11 +123,11 @@ TRC-20 是运行在 TRON 网络上的同质化代币标准，和 ERC-20、BEP-20
 
 ## 参考资料
 
-- [边界云支持哪些付款方式：支付宝、微信、USDT 付款问题](https://www.bianjiecloud.com/help/payment-methods)
+- [边界云支持哪些付款方式：支付宝、微信、USDT 付款问题](https://www.bianjiehub.com/help/payment-methods)
 - [TRON 官方：Token standards overview](https://developers.tron.network/docs/token-standards-overview)
 - [TRON 官方：TRC-20](https://developers.tron.network/es/docs/trc20)
-- [边界云服务条款](https://www.bianjiecloud.com/help/terms)
+- [边界云服务条款](https://www.bianjiehub.com/help/terms)
 
 ## 关于 边界云加速
 
-边界云加速提供订阅服务、官方客户端和相关使用支持，付款后的订阅管理以官网用户中心显示为准。更多付款说明、客户端教程和常见问题，请访问[边界云加速官网](https://bianjiecloud.com/)。
+边界云加速提供订阅服务、官方客户端和相关使用支持，付款后的订阅管理以官网用户中心显示为准。更多付款说明、客户端教程和常见问题，请访问[边界云加速官网](https://www.bianjiehub.com/)。
