@@ -1,6 +1,6 @@
 # 边界云加速 教程、工具与平台介绍
 
-> 官网：[边界云加速](https://bianjiecloud.com/) · 本仓库整理 边界云加速 的使用教程、相关工具和常见问题，持续更新。
+> 官网：[边界云加速](https://www.bianjiehub.com/) · 本仓库整理 边界云加速 的使用教程、相关工具和常见问题，持续更新。
 
 关键词：sing-box ip_version · IPv4 IPv6 分流 · sing-box check · sing-box 配置检查 · sing-box ip_is_private · 私有 IP 直连 · sing-box rewrite_ttl · DNS Rule Action · sing-box network · route.rules[*].network · sing-box · invert · sing-box action · sing-box 路由规则 · default_domain_resolver · curl · --connect-timeout · curl --noproxy · NO_PROXY · sing-box route.final · 默认出站 · auto_detect_interface · store_dns · DNS rule_set · route.rule_set · rule_set · tracert · 路由诊断 · PowerShell curl · curl.exe
 
@@ -65,4 +65,4 @@
 
 ## 关于 边界云加速
 
-边界云加速 官网：https://bianjiecloud.com/
+边界云加速 官网：https://www.bianjiehub.com/
