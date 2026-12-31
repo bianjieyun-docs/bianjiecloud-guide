@@ -1,4 +1,4 @@
-> 本文整理自 [边界云加速 官网《Clash Verge Rev 怎么导入订阅：Windows / macOS 使用教程 · 边界云加速》](https://www.bianjiecloud.com/help/clash-verge-rev)，更新于 2026-10-20。
+> 本文整理自 [边界云加速 官网《Clash Verge Rev 怎么导入订阅：Windows / macOS 使用教程 · 边界云加速》](https://www.bianjiehub.com/help/clash-verge-rev)，更新于 2026-10-20。
 
 # Clash Verge Rev 订阅导入与系统代理配置：Windows / macOS 完整步骤
 
@@ -163,8 +163,8 @@ Clash Verge Rev 官方仓库列出了系统代理、系统代理守卫以及 TUN
 - [Clash Verge Rev 官方 GitHub 仓库](https://github.com/Clash-Verge-rev/clash-verge-rev)
 - [Clash Verge Rev 官方 Releases 页面](https://github.com/Clash-Verge-rev/clash-verge-rev/releases)
 - [Clash Verge Rev 官方文档：订阅导入](https://www.clashverge.dev/guide/profile.html)
-- [边界云加速官网原文：Clash Verge Rev 怎么导入订阅](https://www.bianjiecloud.com/help/clash-verge-rev)
+- [边界云加速官网原文：Clash Verge Rev 怎么导入订阅](https://www.bianjiehub.com/help/clash-verge-rev)
 
 ## 关于 边界云加速
 
-[边界云加速](https://bianjiecloud.com/) 提供面向 Windows、macOS、Android 和 iOS 等设备的网络接入与客户端使用说明。本文仅介绍 Clash Verge Rev 的安装、订阅导入和基础代理设置，具体服务内容以官网页面为准；使用网络服务时请遵守当地法律法规。
+[边界云加速](https://www.bianjiehub.com/) 提供面向 Windows、macOS、Android 和 iOS 等设备的网络接入与客户端使用说明。本文仅介绍 Clash Verge Rev 的安装、订阅导入和基础代理设置，具体服务内容以官网页面为准；使用网络服务时请遵守当地法律法规。
