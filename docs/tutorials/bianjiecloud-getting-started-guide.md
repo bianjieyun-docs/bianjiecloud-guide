@@ -1,4 +1,4 @@
-> 本文整理自 [边界云加速 官网原文](https://www.bianjiecloud.com/help/getting-started)，原文更新于 2026-10-17。
+> 本文整理自 [边界云加速 官网原文](https://www.bianjiehub.com/help/getting-started)，原文更新于 2026-10-17。
 
 # 2026 年 10 月边界云新手指南：注册、套餐与第一次连接
 
@@ -76,5 +76,5 @@
 
 ## 关于 边界云加速
 
-边界云加速提供从注册、套餐购买到客户端连接的使用指南，帮助用户完成第一次连接。官网：https://bianjiecloud.com/
+边界云加速提供从注册、套餐购买到客户端连接的使用指南，帮助用户完成第一次连接。官网：https://www.bianjiehub.com/
 
