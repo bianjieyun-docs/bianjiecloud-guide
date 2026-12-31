@@ -1,4 +1,4 @@
-> 本文由 [边界云加速](https://bianjiecloud.com/) 整理，更新于 2026-11-06。
+> 本文由 [边界云加速](https://www.bianjiehub.com/) 整理，更新于 2026-11-06。
 
 # sing-box check 怎么判断配置检查成功？用退出状态排查 JSON 配置
 
@@ -272,4 +272,4 @@ Get-ChildItem
 
 ## 关于 边界云加速
 
-[边界云加速](https://bianjiecloud.com/) 提供跨平台网络连接与订阅使用服务，适用于 Windows、macOS、Android、iOS 以及常见代理客户端。使用相关服务和网络工具时，请遵守当地法律法规。
+[边界云加速](https://www.bianjiehub.com/) 提供跨平台网络连接与订阅使用服务，适用于 Windows、macOS、Android、iOS 以及常见代理客户端。使用相关服务和网络工具时，请遵守当地法律法规。
