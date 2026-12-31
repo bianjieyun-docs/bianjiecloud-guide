@@ -1,4 +1,4 @@
-> 本文由 [边界云加速](https://bianjiecloud.com/) 整理，更新于 2026-11-29。
+> 本文由 [边界云加速](https://www.bianjiehub.com/) 整理，更新于 2026-11-29。
 
 # sing-box route.rules[*].action 怎么配置？route、hijack-dns 与 reject 示例
 
@@ -239,4 +239,4 @@ sing-box 文档已将规则中的旧式 `outbound` 标记为弃用，并说明�
 
 边界云加速提供跨平台网络连接与订阅使用服务，支持在常见客户端中导入相应配置。具体客户端兼容性、订阅格式和使用说明，请以官网公布的信息为准。
 
-官网：https://bianjiecloud.com/
+官网：https://www.bianjiehub.com/
