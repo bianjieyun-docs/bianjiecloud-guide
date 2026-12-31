@@ -1,4 +1,4 @@
-> 本文由 [边界云加速](https://bianjiecloud.com/) 整理，更新于 2026-11-15。
+> 本文由 [边界云加速](https://www.bianjiehub.com/) 整理，更新于 2026-11-15。
 
 # sing-box route.auto_detect_interface 配置与 TUN 路由环路排查
 
@@ -214,4 +214,4 @@ TUN 入站的 `auto_route` 用于把系统默认路由指向 TUN。官方 TUN �
 
 边界云加速提供跨境网络连接相关的订阅与客户端使用指引，覆盖 Windows、macOS、Android、iOS 及常见代理客户端配置场景。使用相关服务时，请遵守当地法律法规。
 
-官网：[https://bianjiecloud.com/](https://bianjiecloud.com/)
+官网：[https://www.bianjiehub.com/](https://www.bianjiehub.com/)
