@@ -1,4 +1,4 @@
-> 本文由 [边界云加速](https://bianjiecloud.com/) 整理，更新于 2026-12-23。
+> 本文由 [边界云加速](https://www.bianjiehub.com/) 整理，更新于 2026-12-23。
 
 # sing-box ip_is_private 怎么配置？私有 IP 直连规则与排查
 
@@ -151,4 +151,4 @@ sing-box check -c config.json
 
 ## 关于 边界云加速
 
-边界云加速提供跨平台网络加速与订阅使用服务，本文仅介绍 sing-box 路由字段的配置与排查思路。使用网络服务时请遵守当地法律法规，官网地址：[https://bianjiecloud.com/](https://bianjiecloud.com/)。
+边界云加速提供跨平台网络加速与订阅使用服务，本文仅介绍 sing-box 路由字段的配置与排查思路。使用网络服务时请遵守当地法律法规，官网地址：[https://www.bianjiehub.com/](https://www.bianjiehub.com/)。
