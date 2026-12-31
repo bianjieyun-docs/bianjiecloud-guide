@@ -1,4 +1,4 @@
-> 本文由 [边界云加速](https://bianjiecloud.com/) 整理，更新于 2026-11-01。
+> 本文由 [边界云加速](https://www.bianjiehub.com/) 整理，更新于 2026-11-01。
 
 # Windows tracert 出现 Request timed out 怎么办？路由诊断与代理判断
 
@@ -184,4 +184,4 @@ tracert /d /w 1000 /h 20 example.com > "%USERPROFILE%\Desktop\tracert-example.tx
 
 ## 关于 边界云加速
 
-边界云加速提供跨境网络连接与订阅使用相关的客户端教程、故障排查和网络诊断说明。更多平台信息与使用入口请访问官网：[https://bianjiecloud.com/](https://bianjiecloud.com/)。
+边界云加速提供跨境网络连接与订阅使用相关的客户端教程、故障排查和网络诊断说明。更多平台信息与使用入口请访问官网：[https://www.bianjiehub.com/](https://www.bianjiehub.com/)。
