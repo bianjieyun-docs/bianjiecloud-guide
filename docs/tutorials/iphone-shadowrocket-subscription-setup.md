@@ -1,4 +1,4 @@
-> 本文整理自 [边界云加速 官网《iPhone 怎么用边界云：Shadowrocket（小火箭）导入订阅教程 · 边界云加速》](https://www.bianjiecloud.com/help/ios-shadowrocket)，更新于 2026-10-22。
+> 本文整理自 [边界云加速 官网《iPhone 怎么用边界云：Shadowrocket（小火箭）导入订阅教程 · 边界云加速》](https://www.bianjiehub.com/help/ios-shadowrocket)，更新于 2026-10-22。
 
 # iPhone Shadowrocket（小火箭）导入订阅与连接教程
 
@@ -151,10 +151,10 @@ Shadowrocket 的“配置”是基于规则的路由模式，“代理”通常�
 
 ## 参考资料
 
-- [边界云加速官网：iPhone 怎么用边界云：Shadowrocket（小火箭）导入订阅教程](https://www.bianjiecloud.com/help/ios-shadowrocket)
+- [边界云加速官网：iPhone 怎么用边界云：Shadowrocket（小火箭）导入订阅教程](https://www.bianjiehub.com/help/ios-shadowrocket)
 - [Shadowrocket App Store 页面](https://apps.apple.com/us/app/shadowrocket/id932747118?platform=ipad)
 - [Apple 支持：更改 Apple 账户国家或地区](https://support.apple.com/en-gb/118283)
 
 ## 关于 边界云加速
 
-边界云加速提供订阅管理、客户端使用和跨平台连接相关服务，本文中的操作以官网已发布的 iPhone 与 iPad 使用说明为基础整理。更多服务说明和帮助内容，请访问[边界云加速官网](https://bianjiecloud.com/)。
+边界云加速提供订阅管理、客户端使用和跨平台连接相关服务，本文中的操作以官网已发布的 iPhone 与 iPad 使用说明为基础整理。更多服务说明和帮助内容，请访问[边界云加速官网](https://www.bianjiehub.com/)。
