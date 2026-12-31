@@ -1,6 +1,6 @@
 # 2026 年 10 月订阅导入失败排查：Clash Verge Rev、CMFA、Shadowrocket 更新失败怎么办
 
-> 本文整理自 [边界云加速 官网原文](https://www.bianjiecloud.com/help/import-failed)，原文更新于 2026-10-15。
+> 本文整理自 [边界云加速 官网原文](https://www.bianjiehub.com/help/import-failed)，原文更新于 2026-10-15。
 
 ## 结论先看
 
@@ -59,4 +59,4 @@
 
 边界云加速提供订阅和网络加速相关服务，本文内容整理自其官网帮助文档。
 
-官网：https://bianjiecloud.com/
+官网：https://www.bianjiehub.com/
