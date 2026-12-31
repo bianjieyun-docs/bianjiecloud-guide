@@ -1,4 +1,4 @@
-> 本文整理自 [边界云加速 官网《边界云线路怎么选：测速、延迟与地区 · 边界云加速》](https://www.bianjiecloud.com/help/choose-line)，更新于 2026-10-19。
+> 本文整理自 [边界云加速 官网《边界云线路怎么选：测速、延迟与地区 · 边界云加速》](https://www.bianjiehub.com/help/choose-line)，更新于 2026-10-19。
 
 # 代理线路怎么选：Clash Verge Rev 测速、地区与用途判断
 
@@ -150,7 +150,7 @@
 
 ## 参考资料
 
-- [边界云加速官网《边界云线路怎么选：测速、延迟与地区》](https://www.bianjiecloud.com/help/choose-line)
+- [边界云加速官网《边界云线路怎么选：测速、延迟与地区》](https://www.bianjiehub.com/help/choose-line)
 - [Clash Verge Rev 官方 GitHub 仓库](https://github.com/clash-verge-rev/clash-verge-rev)
 - [Clash Verge Rev 官方 Release 页面](https://github.com/Clash-Verge-rev/clash-verge-rev/releases)
 - [Clash Verge Rev 官方文档仓库](https://github.com/clash-verge-rev/clash-verge-rev.github.io)
@@ -160,4 +160,4 @@
 
 边界云加速提供跨境网络访问相关服务与客户端使用说明，本文仅整理线路选择和实际验证方法。使用服务时请遵守当地法律法规以及目标网站、在线服务的使用规则。
 
-官网：[https://bianjiecloud.com/](https://bianjiecloud.com/)
+官网：[https://www.bianjiehub.com/](https://www.bianjiehub.com/)
