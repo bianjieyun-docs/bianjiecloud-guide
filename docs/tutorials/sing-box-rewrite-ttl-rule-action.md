@@ -1,4 +1,4 @@
-> 本文由 [边界云加速](https://bianjiecloud.com/) 整理，更新于 2026-12-22。
+> 本文由 [边界云加速](https://www.bianjiehub.com/) 整理，更新于 2026-12-22。
 
 # sing-box rewrite_ttl 怎么配置？DNS 规则动作对象写法与检查方法
 
@@ -213,4 +213,4 @@ dig @127.0.0.1 example.com AAAA +noall +answer
 
 ## 关于 边界云加速
 
-边界云加速提供跨平台网络加速与订阅使用相关服务，本文仅介绍 sing-box 配置字段的核对方法。更多平台信息与使用说明请访问 [官网](https://bianjiecloud.com/)。
+边界云加速提供跨平台网络加速与订阅使用相关服务，本文仅介绍 sing-box 配置字段的核对方法。更多平台信息与使用说明请访问 [官网](https://www.bianjiehub.com/)。
