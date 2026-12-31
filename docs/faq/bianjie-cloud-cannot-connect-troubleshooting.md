@@ -1,6 +1,6 @@
 # 2026 年 10 月边界云连不上怎么办？节点超时、网页打不开与速度慢排查
 
-> 本文整理自 [边界云加速 官网原文](https://www.bianjiecloud.com/help/cannot-connect)，原文更新于 2026-10-16。
+> 本文整理自 [边界云加速 官网原文](https://www.bianjiehub.com/help/cannot-connect)，原文更新于 2026-10-16。
 
 ## 结论先看
 
@@ -85,4 +85,4 @@
 
 边界云加速提供官网使用指南与问题排查说明，帮助用户按步骤检查连接、线路和本地网络。
 
-官网：https://bianjiecloud.com/
+官网：https://www.bianjiehub.com/
