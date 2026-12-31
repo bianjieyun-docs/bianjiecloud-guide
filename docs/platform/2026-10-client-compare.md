@@ -1,6 +1,6 @@
 # 2026 年 10 月官方客户端与 Clash、Shadowrocket 怎么选：边界云客户端对比
 
-> 本文整理自 [边界云加速 官网原文](https://www.bianjiecloud.com/help/client-compare)，原文更新于 2026-10-15。
+> 本文整理自 [边界云加速 官网原文](https://www.bianjiehub.com/help/client-compare)，原文更新于 2026-10-15。
 
 ## 结论先看
 
@@ -62,4 +62,4 @@ Linux 用户可以安装 Clash Verge Rev 的 Linux 版本，导入方法和 Wind
 
 ## 关于边界云加速
 
-边界云加速提供官方客户端和多种第三方客户端使用方式，用户可以根据设备系统和使用习惯选择合适的客户端。官网：https://bianjiecloud.com/
+边界云加速提供官方客户端和多种第三方客户端使用方式，用户可以根据设备系统和使用习惯选择合适的客户端。官网：https://www.bianjiehub.com/
