@@ -1,4 +1,4 @@
-> 本文整理自 [边界云加速 官网《Mac 怎么用边界云：macOS 官方客户端安装教程（Intel / Apple 芯片） · 边界云加速》](https://www.bianjiecloud.com/help/official-client-macos)，更新于 2026-10-22。
+> 本文整理自 [边界云加速 官网《Mac 怎么用边界云：macOS 官方客户端安装教程（Intel / Apple 芯片） · 边界云加速》](https://www.bianjiehub.com/help/official-client-macos)，更新于 2026-10-22。
 
 # Mac 安装边界云官方客户端：Apple 芯片与 Intel 版选择指南
 
@@ -59,7 +59,7 @@ Apple 官方文档明确区分了这两种显示方式：搭载 Apple 芯片的 
 下载地址应以边界云官方页面为准：
 
 ```text
-https://www.bianjiecloud.com/downloads
+https://www.bianjiehub.com/downloads
 ```
 
 下载完成后，通常会得到一个 `.dmg` 文件。建议不要从来源不明的网盘、论坛附件或第三方打包页面获取客户端。macOS 的“门禁”机制会检查从互联网下载的 App 的开发者签名和公证状态，但这并不意味着用户可以忽略下载来源。Apple 也提醒，运行未经签名或公证的软件可能带来恶意软件和隐私风险。([support.apple.com](https://support.apple.com/zh-cn/102445))
@@ -209,8 +209,8 @@ Apple 的官方流程是：先尝试打开 App，再到“系统设置 → 隐�
 
 ## 参考资料
 
-- [边界云官网：macOS 官方客户端安装教程](https://www.bianjiecloud.com/help/official-client-macos)
-- [边界云下载中心](https://www.bianjiecloud.com/downloads)
+- [边界云官网：macOS 官方客户端安装教程](https://www.bianjiehub.com/help/official-client-macos)
+- [边界云下载中心](https://www.bianjiehub.com/downloads)
 - [Apple 支持：在 Mac 上查看“关于本机”设置](https://support.apple.com/zh-cn/guide/mac-help/mchlea7173f3/mac)
 - [Apple 支持：搭载 Apple 芯片的 Mac 电脑](https://support.apple.com/zh-cn/116943)
 - [Apple 支持：在 Mac 上安全地打开 App](https://support.apple.com/zh-cn/102445)
@@ -221,4 +221,4 @@ Apple 的官方流程是：先尝试打开 App，再到“系统设置 → 隐�
 
 边界云加速提供跨平台客户端和订阅接入方式，支持用户在 macOS 等设备上完成登录、线路选择与网络连接。本文内容以官网发布的 macOS 客户端说明为基础整理，具体客户端版本和页面名称可能随更新变化。
 
-官网：[https://bianjiecloud.com/](https://bianjiecloud.com/)
+官网：[https://www.bianjiehub.com/](https://www.bianjiehub.com/)
