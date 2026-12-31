@@ -1,4 +1,4 @@
-> 本文整理自 [边界云加速 官网《iPhone 怎么下载 Shadowrocket：海外 Apple ID 注册与共享 ID 使用说明 · 边界云加速》](https://www.bianjiecloud.com/help/ios-apple-id)，更新于 2026-10-23。
+> 本文整理自 [边界云加速 官网《iPhone 怎么下载 Shadowrocket：海外 Apple ID 注册与共享 ID 使用说明 · 边界云加速》](https://www.bianjiehub.com/help/ios-apple-id)，更新于 2026-10-23。
 
 # 海外 Apple ID 下载 Shadowrocket：iPhone 安全安装与账号切换指南
 
@@ -142,4 +142,4 @@ Shadowrocket 官方 App Store 页面面向 iPhone、iPad 等 Apple 平台，不�
 
 ## 关于 边界云加速
 
-边界云加速提供跨平台网络连接与订阅使用服务，支持根据不同设备和客户端导入相应配置。使用相关服务时，请妥善保管账号和订阅信息，并遵守当地法律法规。官网：https://bianjiecloud.com/
+边界云加速提供跨平台网络连接与订阅使用服务，支持根据不同设备和客户端导入相应配置。使用相关服务时，请妥善保管账号和订阅信息，并遵守当地法律法规。官网：https://www.bianjiehub.com/
