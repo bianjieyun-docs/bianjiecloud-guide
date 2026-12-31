@@ -1,4 +1,4 @@
-> 本文由 [边界云加速](https://bianjiecloud.com/) 整理，更新于 2026-10-16。
+> 本文由 [边界云加速](https://www.bianjiehub.com/) 整理，更新于 2026-10-16。
 
 # sing-box 1.14+ hijack-dns 规则验证与最小修复教程
 
@@ -300,4 +300,4 @@ sing-box check -c config.json
 
 ## 关于 边界云加速
 
-[边界云加速](https://bianjiecloud.com/) 提供跨平台网络加速与订阅使用指引，覆盖 Windows、macOS、Android 和 iOS 等常见客户端场景。你可以访问官网了解服务说明及客户端配置相关信息。
+[边界云加速](https://www.bianjiehub.com/) 提供跨平台网络加速与订阅使用指引，覆盖 Windows、macOS、Android 和 iOS 等常见客户端场景。你可以访问官网了解服务说明及客户端配置相关信息。
