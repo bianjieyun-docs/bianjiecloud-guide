@@ -1,4 +1,4 @@
-> 本文由 [边界云加速](https://bianjiecloud.com/) 整理，更新于 2026-12-30。
+> 本文由 [边界云加速](https://www.bianjiehub.com/) 整理，更新于 2026-12-30。
 
 # sing-box ip_version 怎么配置？按 IPv4 / IPv6 分流排查教程
 
@@ -197,4 +197,4 @@ curl --proxy http://127.0.0.1:2080/ --connect-timeout 5 "https://[2606:4700:4700
 
 ## 关于 边界云加速
 
-边界云加速提供跨平台网络连接与订阅使用相关的教程，覆盖 Windows、macOS、Android、iOS 以及常见代理客户端。更多平台说明和使用文档请访问官网：https://bianjiecloud.com/ 。
+边界云加速提供跨平台网络连接与订阅使用相关的教程，覆盖 Windows、macOS、Android、iOS 以及常见代理客户端。更多平台说明和使用文档请访问官网：https://www.bianjiehub.com/ 。
