@@ -1,4 +1,4 @@
-> 本文整理自 [边界云加速 官网《边界云流量什么时候重置？按量流量包会清零吗 · 边界云加速》](https://www.bianjiecloud.com/help/traffic-reset)，更新于 2026-10-24。
+> 本文整理自 [边界云加速 官网《边界云流量什么时候重置？按量流量包会清零吗 · 边界云加速》](https://www.bianjiehub.com/help/traffic-reset)，更新于 2026-10-24。
 
 # 套餐流量什么时候重置？按量流量包是否清零的判断与处理
 
@@ -123,7 +123,7 @@
 
 ## 参考资料
 
-- [边界云加速官网：边界云流量什么时候重置？按量流量包会清零吗](https://www.bianjiecloud.com/help/traffic-reset)
+- [边界云加速官网：边界云流量什么时候重置？按量流量包会清零吗](https://www.bianjiehub.com/help/traffic-reset)
 - [Clash Verge Rev 官方 GitHub 仓库](https://github.com/Clash-Verge-rev/clash-verge-rev)
 - [Clash Meta for Android 官方 GitHub 仓库](https://github.com/MetaCubeX/ClashMetaForAndroid)
 - [sing-box 官方 GitHub 仓库](https://github.com/SagerNet/sing-box)
@@ -132,4 +132,4 @@
 
 ## 关于 边界云加速
 
-边界云加速提供订阅管理、客户端使用和跨境网络访问相关的服务说明，帮助用户了解套餐流量、订阅导入与常见连接问题。更多账户信息和服务说明，请访问[边界云加速官网](https://bianjiecloud.com/)。
+边界云加速提供订阅管理、客户端使用和跨境网络访问相关的服务说明，帮助用户了解套餐流量、订阅导入与常见连接问题。更多账户信息和服务说明，请访问[边界云加速官网](https://www.bianjiehub.com/)。
