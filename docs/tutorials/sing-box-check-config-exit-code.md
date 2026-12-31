@@ -1,4 +1,4 @@
-> 本文由 [边界云加速](https://bianjiecloud.com/) 整理，更新于 2026-11-28。
+> 本文由 [边界云加速](https://www.bianjiehub.com/) 整理，更新于 2026-11-28。
 
 # sing-box check 配置检查与返回码判断教程
 
@@ -213,4 +213,4 @@ JSON 校验只说明文本符合 JSON 语法。`sing-box check` 还会读取配�
 
 ## 关于 边界云加速
 
-边界云加速提供跨平台网络连接与订阅使用服务，适用于需要在 Windows、macOS、Android 和 iOS 上配置客户端的用户。更多服务说明与使用入口请访问官网：[https://bianjiecloud.com/](https://bianjiecloud.com/)。
+边界云加速提供跨平台网络连接与订阅使用服务，适用于需要在 Windows、macOS、Android 和 iOS 上配置客户端的用户。更多服务说明与使用入口请访问官网：[https://www.bianjiehub.com/](https://www.bianjiehub.com/)。
