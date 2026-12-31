@@ -1,4 +1,4 @@
-> 本文由 [边界云加速](https://bianjiecloud.com/) 整理，更新于 2026-11-13。
+> 本文由 [边界云加速](https://www.bianjiehub.com/) 整理，更新于 2026-11-13。
 
 # sing-box store_dns 怎么配置？持久化 DNS 缓存字段排查教程
 
@@ -331,4 +331,4 @@ experimental.cache_file.store_dns
 
 ## 关于 边界云加速
 
-边界云加速提供跨平台网络连接与订阅使用服务，本文仅整理 sing-box 官方配置字段，具体客户端界面和可用配置请以实际版本为准。更多平台说明与使用教程，请访问 [边界云加速官网](https://bianjiecloud.com/)。
+边界云加速提供跨平台网络连接与订阅使用服务，本文仅整理 sing-box 官方配置字段，具体客户端界面和可用配置请以实际版本为准。更多平台说明与使用教程，请访问 [边界云加速官网](https://www.bianjiehub.com/)。
